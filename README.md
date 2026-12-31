@@ -1,3 +1,3 @@
-# Hi, I'm Larry (Peilin) Zhong 👋 
+# Hi, I'm Larry (Peilin) Zhong 👋
 
-## [My page](http://larryzpl123.github.io/)
+<a href="https://larryzpl123.github.io/"><img src="https://img.shields.io/badge/My_page-0969da?style=for-the-badge" alt="My page" height="45"></a>
